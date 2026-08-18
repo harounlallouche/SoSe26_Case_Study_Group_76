@@ -1,0 +1,36 @@
+# Python cache / temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local environment / secrets
+.env
+.env.*
+
+# -------------------------------------------------------------------
+# IDA COURSE DATA
+# -------------------------------------------------------------------
+# Do not commit the supplied/original dataset.
+# Ignore everything placed in Data/ by default ...
+Data/**
+
+# ... but keep the folder itself in Git ...
+!Data/.gitkeep
+
+# ... and later allow the one required final Case Study dataset.
+!Data/SoSe26_Case_Study_finalData_Group_76.csv
